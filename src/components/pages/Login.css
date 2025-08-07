@@ -1,6 +1,7 @@
 .login-background {
-    background: url("C:\Users\LENOVO\Desktop\AgriTrade Hub App\agritrade-hub-app\src\assets\images\Agriculture.jpg"), linear-gradient(#e6f0da, #d2e5b1);
+  background-image: url('../../assets/images/Agriculture.jpg'), linear-gradient(#e6f0da, #d2e5b1);
     background-size: cover;
+    opacity: 0.8;
     background-repeat: no-repeat;
     background-position: center;
     min-height: 100vh;
